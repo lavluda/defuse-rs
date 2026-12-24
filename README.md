@@ -1,5 +1,12 @@
 # defuse-rs
 
+[![CI](https://github.com/lavluda/defuse-rs/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/lavluda/defuse-rs/actions/workflows/test.yml)
+[![Version](https://img.shields.io/github/v/tag/lavluda/defuse-rs?label=version&sort=semver)](https://github.com/lavluda/defuse-rs/tags)
+[![Rust version](https://img.shields.io/badge/rust-1.89%2B-orange)](https://github.com/lavluda/defuse-rs/blob/main/Cargo.toml)
+[![License](https://img.shields.io/github/license/lavluda/defuse-rs)](https://github.com/lavluda/defuse-rs/blob/main/LICENSE)
+[![Dependencies](https://deps.rs/repo/github/lavluda/defuse-rs/status.svg)](https://deps.rs/repo/github/lavluda/defuse-rs)
+[![Open issues](https://img.shields.io/github/issues/lavluda/defuse-rs)](https://github.com/lavluda/defuse-rs/issues)
+
 Rust support for the password-based ciphertext format of
 [defuse/php-encryption](https://github.com/defuse/php-encryption) version 2.
 
